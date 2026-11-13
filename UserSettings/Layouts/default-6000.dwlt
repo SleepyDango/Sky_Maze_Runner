@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Project
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -1291,9 +1291,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 10.7, y: 0, z: 9.28}
+    m_Target: {x: 2.11, y: 1, z: -4.1}
     speed: 2
-    m_Value: {x: 10.7, y: 0, z: 9.28}
+    m_Value: {x: 2.1100004, y: 1.0000001, z: -4.0999994}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1340,17 +1340,17 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.22193769, y: 0.010247855, z: -0.0023381442, w: -0.97502464}
+    m_Target: {x: 0.31806916, y: -0.23086256, z: 0.08025627, w: 0.91607136}
     speed: 2
-    m_Value: {x: -0.22193326, y: 0.0102476515, z: -0.0023380977, w: -0.9750052}
+    m_Value: {x: 0.31924975, y: -0.22965638, z: 0.08014651, w: 0.9159226}
   m_Size:
-    m_Target: 6.897197
+    m_Target: 5.4590764
     speed: 2
-    m_Value: 6.897197
+    m_Value: 5.2239966
   m_Ortho:
-    m_Target: 1
+    m_Target: 0
     speed: 2
-    m_Value: 1
+    m_Value: 0
   m_CameraSettings:
     m_Speed: 1
     m_SpeedNormalized: 0.5
@@ -1426,16 +1426,47 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_rawData: 568105589213676944
+      - m_rawData: 568105589213738822
       m_LastClickedID:
-        m_rawData: 568105589213676944
+        m_rawData: 568105589213738822
       m_ExpandedIDs:
-      - m_rawData: 568105589213707688
-      - m_rawData: 568105589213708728
+      - m_rawData: 568105589213752322
+      - m_rawData: 568105589213753740
+      - m_rawData: 568105589213753744
+      - m_rawData: 568105589213753748
+      - m_rawData: 568105589213753752
+      - m_rawData: 568105589213753760
+      - m_rawData: 568105589213753764
+      - m_rawData: 568105589213753768
+      - m_rawData: 568105589213753772
+      - m_rawData: 568105589213753780
+      - m_rawData: 568105589213753784
+      - m_rawData: 568105589213753788
+      - m_rawData: 568105589213753792
+      - m_rawData: 568105589213753796
+      - m_rawData: 568105589213753804
+      - m_rawData: 568105589213753808
+      - m_rawData: 568105589213753812
+      - m_rawData: 568105589213753816
+      - m_rawData: 568105589213753820
+      - m_rawData: 568105589213753828
+      - m_rawData: 568105589213753832
+      - m_rawData: 568105589213753840
+      - m_rawData: 568105589213753844
+      - m_rawData: 568105589213753848
+      - m_rawData: 568105589213753852
+      - m_rawData: 568105589213753856
+      - m_rawData: 568105589213753860
+      - m_rawData: 568105589213753868
+      - m_rawData: 568105589213753908
+      - m_rawData: 568105589213755264
+      - m_rawData: 568105589213756062
+      - m_rawData: 568105584918841186
+      - m_rawData: 568105584918841284
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: Landmine (1)
-        m_OriginalName: Landmine (1)
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -1443,10 +1474,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_rawData: 568105589213677028
+          m_rawData: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 9}
@@ -1509,7 +1540,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefab
+    - Packages/com.unity.render-pipelines.universal/Runtime/Materials
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1529,7 +1560,9 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_rawData: 0
-    m_ExpandedIDs: []
+    m_ExpandedIDs:
+    - m_rawData: 0
+    - m_rawData: 568105584918840788
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1559,18 +1592,23 @@ MonoBehaviour:
   m_AssetTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 568105589213676944
+    - m_rawData: 568105589213738822
     m_LastClickedID:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918848608
-    - m_rawData: 568105584918848656
-    - m_rawData: 568105584918848658
-    - m_rawData: 568105584918874770
-    - m_rawData: 568105584918874816
-    - m_rawData: 568105584918874868
-    - m_rawData: 568105584918875952
+    - m_rawData: 568105584918840788
+    - m_rawData: 568105584918841098
+    - m_rawData: 568105584918841114
+    - m_rawData: 568105584918841122
+    - m_rawData: 568105584918841126
+    - m_rawData: 568105584918841128
+    - m_rawData: 568105584918841132
+    - m_rawData: 568105584918841142
+    - m_rawData: 568105584918844506
+    - m_rawData: 568105584918846940
+    - m_rawData: 568105584918846942
+    - m_rawData: 568105587066273791
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1599,9 +1637,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_rawData: 568105589213676944
+    - m_rawData: 568105589213738822
     m_LastClickedEntityId:
-      m_rawData: 568105589213676944
+      m_rawData: 568105589213738822
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
