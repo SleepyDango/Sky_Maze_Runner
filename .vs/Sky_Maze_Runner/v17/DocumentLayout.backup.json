@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "D:\\Git Fork\\Sky_Maze_Runner\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,11 +29,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mesh2D-Lit-Default.shader",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\2D\\Mesh2D-Lit-Default.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-11-09T12:20:52.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-11-09T12:01:01.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "GrenadeBullet.cs",
               "DocumentMoniker": "D:\\Git Fork\\TPS_CFGit2D005\\Assets\\Scripts\\Weapons\\GrenadeBullet.cs",
               "RelativeDocumentMoniker": "..\\TPS_CFGit2D005\\Assets\\Scripts\\Weapons\\GrenadeBullet.cs",
@@ -33,12 +67,11 @@
               "RelativeToolTip": "..\\TPS_CFGit2D005\\Assets\\Scripts\\Weapons\\GrenadeBullet.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T11:40:02.243Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-30T11:40:02.243Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Health.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\Health.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Health.cs",
@@ -46,12 +79,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Health.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T11:23:28.457Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-30T11:23:28.457Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ExplodingTrigger.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ExplodingTrigger.cs",

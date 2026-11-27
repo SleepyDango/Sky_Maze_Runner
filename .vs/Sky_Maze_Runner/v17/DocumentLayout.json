@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -54,8 +54,7 @@
               "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
               "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
-              "WhenOpened": "2026-11-09T12:01:01.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T12:01:01.577Z"
             },
             {
               "$type": "Document",
@@ -91,8 +90,7 @@
               "RelativeToolTip": "Assets\\Scripts\\ExplodingTrigger.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAgwBUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T16:22:05.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T16:22:05.705Z"
             }
           ]
         }
