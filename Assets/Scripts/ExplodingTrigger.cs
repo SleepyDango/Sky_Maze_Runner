@@ -1,8 +1,6 @@
-using JetBrains.Annotations;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Events;
-using static UnityEditor.PlayerSettings;
 
 public enum ChasingState
 {

@@ -9945,6 +9945,8 @@ GameObject:
   m_Component:
   - component: {fileID: 3881463039713740605}
   - component: {fileID: 6087972516814690009}
+  - component: {fileID: 3500693757537576665}
+  - component: {fileID: 1054103858200141438}
   m_Layer: 0
   m_Name: Boom Monster
   m_TagString: Untagged
@@ -9993,6 +9995,44 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3500693757537576665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932348555460743480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37962d2483904a941b37ab61ab54ac2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Chasing
+  _target: {fileID: 0}
+  _navMeshAgent: {fileID: 0}
+  _chasingRadius: 5
+  _reachingRadius: 1
+--- !u!195 &1054103858200141438
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932348555460743480}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.5
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 0
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
 --- !u!1 &975848575382152020
 GameObject:
   m_ObjectHideFlags: 0
