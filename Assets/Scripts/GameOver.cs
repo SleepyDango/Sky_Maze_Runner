@@ -9,10 +9,6 @@ public class GameOver : MonoBehaviour
     [SerializeField] private GameObject Player;
 
     public static UnityAction _gameOver;
-    private void Start()
-    {
-        GameOverPanel.SetActive(false);
-    }
 
     public void OnPlayerDead()
     { 

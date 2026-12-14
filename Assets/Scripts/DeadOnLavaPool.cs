@@ -6,20 +6,21 @@ public class DeadOnLavaPool : MonoBehaviour
     [SerializeField] private GameObject LavaPool;
     [SerializeField] private GameObject Player;
 
-    private void OnTriggerEnter(Collider LavaPool)
+    private void OnTriggerEnter(Collider Player)
     {
-        if (LavaPool != null)
+        print("Hit" + Player.name);
+        if (Player != null)
         {
-            if (LavaPool.CompareTag("Enemy"))
+            if (Player.CompareTag("Player"))
             {
-                Die();
+                Die(Player.gameObject);
             }
         }
     }
 
-    private void Die()
+    private void Die(GameObject Player)
     {
         GameOverPanel.SetActive(true);
-        Debug.Log("Player Died!");
+        Destroy(Player);
     }
 }
