@@ -1,8 +1,7 @@
 using UnityEngine;
-using UnityEngine.Analytics;
 using UnityEngine.SceneManagement;
 
-public class Victory : MonoBehaviour
+public class VictoryStage2 : MonoBehaviour
 {
     [SerializeField] private GameObject VictoryPanel;
     [SerializeField] private GameObject WinningPoint;
@@ -10,6 +9,6 @@ public class Victory : MonoBehaviour
     public void OnTriggerEnter(Collider collision)
     {
         VictoryPanel.SetActive(true);
-        //SceneManager.LoadScene("Level2");
+        SceneManager.LoadScene("Stage3BattleGround");
     }
 }

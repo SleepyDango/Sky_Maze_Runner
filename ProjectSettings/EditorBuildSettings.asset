@@ -8,5 +8,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Stage1.unity
     guid: d877fd979728bbd47a5c2f576a301174
+  - enabled: 1
+    path: Assets/Scenes/Stage2.unity
+    guid: 3af58110473016c4b9de3226121e3f88
+  - enabled: 1
+    path: Assets/Scenes/Stage3BattleGround.unity
+    guid: 4c6e6960abb19314cb456914b13a7d84
+  - enabled: 1
+    path: Assets/Scenes/Stage4BossBattle.unity
+    guid: 2a4d863fa9b47fa45943ffef98814c27
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

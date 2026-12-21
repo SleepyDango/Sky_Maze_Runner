@@ -125,7 +125,6 @@ GameObject:
   - component: {fileID: 2747460270424675407}
   - component: {fileID: 6784625358537473009}
   - component: {fileID: 918332185848718517}
-  - component: {fileID: 807239803289973494}
   - component: {fileID: 5936345648167458835}
   m_Layer: 0
   m_Name: Cylinder.008
@@ -227,20 +226,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1.2401043
   m_Center: {x: 0.0005081049, y: 0.0000005364418, z: -0.00000047683716}
---- !u!114 &807239803289973494
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2177938338073510454}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04f208fbcc7882d469912718413a9df9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  VictoryPanel: {fileID: 0}
-  WinningPoint: {fileID: 0}
 --- !u!208 &5936345648167458835
 NavMeshObstacle:
   m_ObjectHideFlags: 0
