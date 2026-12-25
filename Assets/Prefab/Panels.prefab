@@ -148,7 +148,6 @@ GameObject:
   - component: {fileID: 4956771698921994124}
   - component: {fileID: 8353172835936240447}
   - component: {fileID: 8809618931920883053}
-  - component: {fileID: 6033922323161569489}
   m_Layer: 5
   m_Name: VictoryPanel
   m_TagString: Untagged
@@ -214,21 +213,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &6033922323161569489
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3687141146503156188}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17a2f6745a3711540ae668888f5bb398, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameFlow
-  _eventListeners: []
-  _gameOverPanel: {fileID: 8113339911876777694}
-  _victoryPanel: {fileID: 3687141146503156188}
 --- !u!1 &5637072049880927976
 GameObject:
   m_ObjectHideFlags: 0

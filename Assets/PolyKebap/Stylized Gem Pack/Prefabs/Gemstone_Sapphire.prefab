@@ -137,6 +137,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2789491799600392839}
   - component: {fileID: 4513694801129214855}
+  - component: {fileID: 1871076070518086365}
   m_Layer: 0
   m_Name: Gemstone_Sapphire
   m_TagString: Untagged
@@ -182,6 +183,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1871076070518086365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4948626485844458610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32d79fa657b08ee47929b7b0c9f45c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  VictoryPanel: {fileID: 0}
+  WinningPoint: {fileID: 4948626485844458610}
 --- !u!1001 &366748537277466362
 PrefabInstance:
   m_ObjectHideFlags: 0
