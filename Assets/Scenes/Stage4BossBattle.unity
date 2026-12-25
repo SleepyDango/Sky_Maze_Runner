@@ -655,6 +655,11 @@ Transform:
   - {fileID: 647020007}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &394976024 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8113339911876777694, guid: 2de67e67e2d17704cb5b367a71e54386, type: 3}
+  m_PrefabInstance: {fileID: 2092883201}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &455669250
 GameObject:
   m_ObjectHideFlags: 0
@@ -1203,8 +1208,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46cc6f3b1dd307f409c2bd135b8c3fb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  _eventListeners:
-  - {fileID: 0}
   GameOverPanel: {fileID: 0}
   Player: {fileID: 920007445}
 --- !u!1 &961739749
@@ -2853,7 +2856,7 @@ PrefabInstance:
     - target: {fileID: 1363415006492517350, guid: cd1e864746775854b8d1bf3b78c464a3, type: 3}
       propertyPath: GameOverPanel
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 394976024}
     - target: {fileID: 4184259338516050474, guid: cd1e864746775854b8d1bf3b78c464a3, type: 3}
       propertyPath: m_Convex
       value: 1
