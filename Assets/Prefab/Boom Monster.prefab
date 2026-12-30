@@ -10008,7 +10008,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExplodingTrigger
   _target: {fileID: 0}
-  _navMeshObstacle: {fileID: 0}
   _explodingRadius: 5
   _damage: 100
   _explodingForce: 0

@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Git Fork\\Sky_Maze_Runner\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -68,11 +68,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "BoomExploding.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\BoomExploding.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BoomExploding.cs",
@@ -80,8 +80,7 @@
               "RelativeToolTip": "Assets\\Scripts\\BoomExploding.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T14:29:44.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-28T14:29:44.118Z"
             },
             {
               "$type": "Document",
@@ -93,7 +92,8 @@
               "RelativeToolTip": "..\\Ball Adventure\\Assets\\Scripts\\DeadEventTrigger.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T13:03:00.248Z"
+              "WhenOpened": "2026-12-11T13:03:00.248Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -141,17 +141,18 @@
               "RelativeToolTip": "..\\Ball Adventure\\Assets\\Scripts\\WinEventTrigger.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T11:40:59.473Z"
+              "WhenOpened": "2026-12-11T11:40:59.473Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ExplodingTrigger.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ExplodingTrigger.cs",
               "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
               "RelativeToolTip": "Assets\\Scripts\\ExplodingTrigger.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-29T16:22:05.705Z",
               "EditorCaption": ""
@@ -166,7 +167,8 @@
               "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
-              "WhenOpened": "2026-12-21T12:50:53.662Z"
+              "WhenOpened": "2026-12-21T12:50:53.662Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

@@ -11,7 +11,6 @@ public enum ChasingState
 public class ExplodingTrigger : MonoBehaviour
 {
     [SerializeField] private Transform _target;
-    [SerializeField] private NavMeshObstacle _navMeshObstacle;
     [SerializeField] private float _explodingRadius = 5f;
     [SerializeField] private int _damage = 100;
     [SerializeField] private float _explodingForce;

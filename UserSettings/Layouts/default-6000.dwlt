@@ -121,7 +121,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 112}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 24
+  controlID: 25
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -147,7 +147,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 25
+  controlID: 26
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -219,7 +219,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 724.8
     y: 0
-    width: 236.79999
+    width: 241.60004
     height: 716.8
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
@@ -243,9 +243,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 961.6
+    x: 966.4
     y: 0
-    width: 215.20007
+    width: 210.40002
     height: 716.8
   m_MinSize: {x: 232, y: 276}
   m_MaxSize: {x: 10002, y: 10026}
@@ -273,8 +273,8 @@ MonoBehaviour:
     y: 0
     width: 359.19995
     height: 716.8
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -1382,9 +1382,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -3.6423397, y: -0.12893574, z: 4.156447}
+    m_Target: {x: -2.86985, y: 0.6890344, z: -5.41904}
     speed: 2
-    m_Value: {x: -3.6423397, y: -0.12893574, z: 4.156447}
+    m_Value: {x: -2.86985, y: 0.6890344, z: -5.41904}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1431,13 +1431,13 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.2507532, y: 0.43745044, z: -0.12844603, w: -0.8539846}
+    m_Target: {x: -0.19230019, y: 0.14251596, z: -0.028227959, w: -0.9705541}
     speed: 2
-    m_Value: {x: -0.25074968, y: 0.4374443, z: -0.12844422, w: -0.85397255}
+    m_Value: {x: -0.1922942, y: 0.14251152, z: -0.02822708, w: -0.9705239}
   m_Size:
-    m_Target: 6.2401786
+    m_Target: 2.4586422
     speed: 2
-    m_Value: 6.2401786
+    m_Value: 2.4586422
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1496,7 +1496,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 724.8
     y: 79.200005
-    width: 234.79999
+    width: 239.60004
     height: 690.8
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1516,14 +1516,46 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_rawData: 568105589213756000
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_rawData: 568105589213756000
+        m_rawData: 0
       m_ExpandedIDs:
-      - m_rawData: 568105589213756018
-      - m_rawData: 568105584918842092
-      - m_rawData: 568105584918842312
+      - m_rawData: 568105589213605120
+      - m_rawData: 568105589213605534
+      - m_rawData: 568105589213607570
+      - m_rawData: 568105589213610552
+      - m_rawData: 568105589213613718
+      - m_rawData: 568105589213614740
+      - m_rawData: 568105589213616632
+      - m_rawData: 568105589213616660
+      - m_rawData: 568105589213618886
+      - m_rawData: 568105589213619882
+      - m_rawData: 568105589213619892
+      - m_rawData: 568105589213619942
+      - m_rawData: 568105589213623110
+      - m_rawData: 568105589213623934
+      - m_rawData: 568105589213625114
+      - m_rawData: 568105589213629308
+      - m_rawData: 568105589213646476
+      - m_rawData: 568105589213646480
+      - m_rawData: 568105589213646484
+      - m_rawData: 568105589213646488
+      - m_rawData: 568105589213646492
+      - m_rawData: 568105589213646496
+      - m_rawData: 568105589213649502
+      - m_rawData: 568105589213649506
+      - m_rawData: 568105589213649510
+      - m_rawData: 568105589213649554
+      - m_rawData: 568105589213649558
+      - m_rawData: 568105589213649568
+      - m_rawData: 568105589213649588
+      - m_rawData: 568105589213649662
+      - m_rawData: 568105589213662254
+      - m_rawData: 568105589213663788
+      - m_rawData: 568105589213673924
+      - m_rawData: 568105589213674282
+      - m_rawData: 568105589213676566
+      - m_rawData: 568105589213677608
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1571,9 +1603,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 961.60004
+    x: 966.4
     y: 79.200005
-    width: 213.20007
+    width: 208.40002
     height: 690.8
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1600,8 +1632,7 @@ MonoBehaviour:
     m_ShowAllHits: 0
     m_SkipHidden: 0
     m_SearchArea: 1
-    m_Folders:
-    - Assets/Scripts
+    m_Folders: []
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1621,12 +1652,7 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_rawData: 0
-    m_ExpandedIDs:
-    - m_rawData: 0
-    - m_rawData: 568105584918843766
-    - m_rawData: 568105584918843768
-    - m_rawData: 568105584918843770
-    - m_rawData: 568105584918843772
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1654,27 +1680,31 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_AssetTreeState:
-    scrollPos: {x: 0, y: 555.2}
-    m_SelectedIDs:
-    - m_rawData: 568105589213756000
+    scrollPos: {x: 0, y: 0}
+    m_SelectedIDs: []
     m_LastClickedID:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918843766
-    - m_rawData: 568105584918843768
-    - m_rawData: 568105584918843770
-    - m_rawData: 568105584918843772
-    - m_rawData: 568105584918844528
-    - m_rawData: 568105584918844530
-    - m_rawData: 568105584918844636
-    - m_rawData: 568105584918845574
-    - m_rawData: 568105584918845578
-    - m_rawData: 568105584918845630
+    - m_rawData: 568105584918866284
+    - m_rawData: 568105584918866346
+    - m_rawData: 568105584918866354
+    - m_rawData: 568105584918866356
+    - m_rawData: 568105584918871546
+    - m_rawData: 568105584918871548
+    - m_rawData: 568105584918871552
+    - m_rawData: 568105584918871558
+    - m_rawData: 568105584918872544
+    - m_rawData: 568105584918872554
+    - m_rawData: 568105584918872556
+    - m_rawData: 568105584918872564
+    - m_rawData: 568105584918872566
+    - m_rawData: 568105584918872580
+    - m_rawData: 568105584918872582
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: Wife
+      m_OriginalName: Wife
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1682,10 +1712,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_rawData: 0
+        m_rawData: 568105584918866966
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 10}
@@ -1698,10 +1728,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 568105589213756000
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_rawData: 568105589213756000
+      m_rawData: 0
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
