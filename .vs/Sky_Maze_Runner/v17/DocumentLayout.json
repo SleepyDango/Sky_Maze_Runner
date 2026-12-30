@@ -3,7 +3,15 @@
   "WorkspaceRootPath": "D:\\Git Fork\\Sky_Maze_Runner\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|d:\\git fork\\sky_maze_runner\\assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boomexploding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -45,10 +53,6 @@
       "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explodingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|D:\\Git Fork\\Sky_Maze_Runner\\assets\\scripts\\chasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7154A36-18B6-1B81-87E1-DE10661463B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -64,71 +68,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "VictoryStage3.cs",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage3.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage3.cs",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage3.cs",
-              "RelativeToolTip": "Assets\\Scripts\\VictoryStage3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "BoomExploding.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\BoomExploding.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoomExploding.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\BoomExploding.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoomExploding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T14:12:36.049Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "VictoryStage2.cs",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage2.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage2.cs",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage2.cs",
-              "RelativeToolTip": "Assets\\Scripts\\VictoryStage2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T14:10:55.612Z"
+              "WhenOpened": "2026-12-28T14:29:44.118Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "VictoryStage1.cs",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage1.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage1.cs",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage1.cs",
-              "RelativeToolTip": "Assets\\Scripts\\VictoryStage1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T14:08:31.104Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FinalVictory.cs",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\FinalVictory.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\FinalVictory.cs",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\FinalVictory.cs",
-              "RelativeToolTip": "Assets\\Scripts\\FinalVictory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T14:04:00.222Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Lit.shader",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
-              "WhenOpened": "2026-12-21T12:50:53.662Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "DeadEventTrigger.cs",
               "DocumentMoniker": "D:\\Git Fork\\Ball Adventure\\Assets\\Scripts\\DeadEventTrigger.cs",
               "RelativeDocumentMoniker": "..\\Ball Adventure\\Assets\\Scripts\\DeadEventTrigger.cs",
@@ -140,7 +97,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "DeadOnLavaPool.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\DeadOnLavaPool.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DeadOnLavaPool.cs",
@@ -152,20 +109,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "GameOver.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\GameOver.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameOver.cs",
               "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\GameOver.cs",
               "RelativeToolTip": "Assets\\Scripts\\GameOver.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T12:28:33.512Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T12:28:33.512Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "PlayerMovement.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\PlayerMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
@@ -177,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "WinEventTrigger.cs",
               "DocumentMoniker": "D:\\Git Fork\\Ball Adventure\\Assets\\Scripts\\WinEventTrigger.cs",
               "RelativeDocumentMoniker": "..\\Ball Adventure\\Assets\\Scripts\\WinEventTrigger.cs",
@@ -189,7 +145,80 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExplodingTrigger.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ExplodingTrigger.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ExplodingTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T16:22:05.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e38be786c41e\\Shaders\\Lit.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-12-21T12:50:53.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinalVictory.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\FinalVictory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FinalVictory.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\FinalVictory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FinalVictory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:04:00.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VictoryStage1.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage1.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VictoryStage1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:08:31.104Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "VictoryStage2.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage2.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VictoryStage2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:10:55.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VictoryStage3.cs",
+              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage3.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryStage3.cs",
+              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\VictoryStage3.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VictoryStage3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:12:36.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Victory.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\Victory.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Victory.cs",
@@ -201,7 +230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "GameFlow.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\GameFlow.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameFlow.cs",
@@ -213,7 +242,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Chasing.cs",
               "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\Chasing.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Chasing.cs",
@@ -222,18 +251,6 @@
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T12:05:31.138Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ExplodingTrigger.cs",
-              "DocumentMoniker": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ExplodingTrigger.cs",
-              "ToolTip": "D:\\Git Fork\\Sky_Maze_Runner\\Assets\\Scripts\\ExplodingTrigger.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ExplodingTrigger.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T16:22:05.705Z"
             }
           ]
         }
